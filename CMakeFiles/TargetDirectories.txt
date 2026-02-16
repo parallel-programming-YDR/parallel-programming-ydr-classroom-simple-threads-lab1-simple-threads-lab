@@ -1,0 +1,3 @@
+/home/unrealkirill/yadro/simple-threads-lab1-GalimovKI/CMakeFiles/lab.dir
+/home/unrealkirill/yadro/simple-threads-lab1-GalimovKI/CMakeFiles/edit_cache.dir
+/home/unrealkirill/yadro/simple-threads-lab1-GalimovKI/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,14 @@
+[
+{
+  "directory": "/home/unrealkirill/yadro/simple-threads-lab1-GalimovKI",
+  "command": "/usr/bin/c++  -I/home/unrealkirill/yadro/simple-threads-lab1-GalimovKI/include -std=gnu++20 -o CMakeFiles/lab.dir/src/main.cpp.o -c /home/unrealkirill/yadro/simple-threads-lab1-GalimovKI/src/main.cpp",
+  "file": "/home/unrealkirill/yadro/simple-threads-lab1-GalimovKI/src/main.cpp",
+  "output": "CMakeFiles/lab.dir/src/main.cpp.o"
+},
+{
+  "directory": "/home/unrealkirill/yadro/simple-threads-lab1-GalimovKI",
+  "command": "/usr/bin/c++  -I/home/unrealkirill/yadro/simple-threads-lab1-GalimovKI/include -std=gnu++20 -o CMakeFiles/lab.dir/src/Hello.cpp.o -c /home/unrealkirill/yadro/simple-threads-lab1-GalimovKI/src/Hello.cpp",
+  "file": "/home/unrealkirill/yadro/simple-threads-lab1-GalimovKI/src/Hello.cpp",
+  "output": "CMakeFiles/lab.dir/src/Hello.cpp.o"
+}
+]
